@@ -1,0 +1,250 @@
+/* ================== GENERAL RESET ================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ================== HEADER / NAVBAR ================== */
+.topbar {
+    background: #dc3545; /* Blood red */
+    color: #fff;
+    padding: 15px 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.topbar .container {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.topbar h1 {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.topbar nav a {
+    margin-left: 20px;
+    font-weight: 500;
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 4px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.topbar nav a:hover {
+    background: #fff;
+    color: #dc3545;
+}
+
+/* ================== MAIN CONTENT ================== */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding-bottom: 50px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #dc3545;
+}
+
+p {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.error {
+    color: #dc3545;
+    background: #f8d7da;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.success {
+    color: #155724;
+    background: #d4edda;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+/* ================== CARDS ================== */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    flex: 1 1 250px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #dc3545;
+}
+
+.card ul {
+    list-style: none;
+}
+
+.card ul li {
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* ================== TABLES ================== */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.table th, .table td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+.table th {
+    background: #dc3545;
+    color: #fff;
+}
+
+.table tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+/* ================== FORMS ================== */
+form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+form label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+form input, form select, form textarea, form button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 4px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+form button {
+    background: #dc3545;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+form button:hover {
+    background: #c82333;
+}
+
+/* ================== DASHBOARD STATS ================== */
+.admin-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.admin-stats .stat {
+    flex: 1 1 200px;
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    font-weight: 600;
+    font-size: 16px;
+    color: #dc3545;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* ================== DASHBOARD NAV ================== */
+.admin-nav {
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.admin-nav a {
+    padding: 10px 15px;
+    background: #dc3545;
+    color: #fff;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+
+.admin-nav a:hover {
+    background: #c82333;
+}
+
+/* ================== FOOTER ================== */
+.footer {
+    background: #343a40;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.footer small {
+    font-size: 14px;
+}
+
+/* ================== RESPONSIVE ================== */
+@media(max-width: 768px){
+    .topbar .container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .topbar nav {
+        margin-top: 10px;
+    }
+
+    .cards, .admin-stats {
+        flex-direction: column;
+    }
+}
